@@ -227,6 +227,9 @@ curl http://127.0.0.1:8000/glossary
 
 See [backlog.md](backlog.md) for known open issues (e.g. YouTube's yt-dlp bot-wall).
 
+Working on this repo with a coding agent (Claude Code, Codex, Cursor, Grok CLI, ...)? Its
+instructions live in [AGENTS.md](AGENTS.md); `CLAUDE.md` just imports that file.
+
 ## Cost
 
 - **Gemini**: free tier, rate-limited two ways - both confirmed by hitting them directly, since
